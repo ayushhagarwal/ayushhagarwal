@@ -31,5 +31,6 @@ Building distributed travel systems at global scale by day, leveraging AI native
 - 🤝 [Teamloop](https://github.com/ayushhagarwal/teamloop) — Slack bot for planning team lunches, potlucks, runs, and fitness sessions
 
 ### Contributions
+- ⭐ [VS Code](https://github.com/microsoft/vscode) — MCP: list, open and navigate children of root directory resources in the built-in MCP resource browser, merged into main ([PR #352394](https://github.com/microsoft/vscode/pull/352394))
 - 🛠️ [App Store Connect CLI](https://github.com/rorkai/App-Store-Connect-CLI) — Server-side analytics filtering for report instances ([PR #1840](https://github.com/rorkai/App-Store-Connect-CLI/pull/1840))
 - 🤖 [ASC CLI Skills](https://github.com/rorkai/app-store-connect-cli-skills) — Analytics collection skill ([PR #58](https://github.com/rorkai/app-store-connect-cli-skills/pull/58))
