@@ -32,5 +32,8 @@ Building distributed travel systems at global scale by day, leveraging AI native
 
 ### Contributions
 - ⭐ [VS Code](https://github.com/microsoft/vscode) — MCP: list, open and navigate children of root directory resources in the built-in MCP resource browser, merged into main ([PR #352394](https://github.com/microsoft/vscode/pull/352394))
-- 🛠️ [App Store Connect CLI](https://github.com/rorkai/App-Store-Connect-CLI) — Server-side analytics filtering for report instances ([PR #1840](https://github.com/rorkai/App-Store-Connect-CLI/pull/1840))
+- 🛠️ [App Store Connect CLI](https://github.com/rorkai/App-Store-Connect-CLI)
+  - Server-side analytics filtering for report instances ([PR #1840](https://github.com/rorkai/App-Store-Connect-CLI/pull/1840))
+  - In-app event checks for territories, schedule limits and text lengths before sending ([PR #4174](https://github.com/rorkai/App-Store-Connect-CLI/pull/4174))
+  - Warning before submitting an in-app event without a deep link ([PR #4163](https://github.com/rorkai/App-Store-Connect-CLI/pull/4163))
 - 🤖 [ASC CLI Skills](https://github.com/rorkai/app-store-connect-cli-skills) — Analytics collection skill ([PR #58](https://github.com/rorkai/app-store-connect-cli-skills/pull/58))
